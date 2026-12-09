@@ -29,19 +29,29 @@ Whether you're starting your first Kaggle competition or trying to improve your 
 
 ```text
 KagglePlaybook/
-│
-├── competitions/
-│   ├──
-│
-├── concepts/
-│   ├──
-│
-├── templates/
-│   ├──
-|
-├── notebooks/
-├── cheatsheets/
-├── learning/
-├── resources/
+├── cheatsheets/       # Quick-reference guides
+├── competitions/      # Competition write-ups and solutions
+├── concepts/          # Machine-learning concepts
+├── learning/          # Learning plans and study notes
+├── notebooks/         # Reproducible, problem-focused notebooks
+├── resources/         # Curated links and references
+├── templates/         # Reusable workflows and frameworks
 └── README.md
 ```
+
+## 📚 Start Here
+
+- [Machine-learning concepts](concepts/README.md)
+- [Time-series fundamentals](concepts/time-series.md)
+- [Interview framework](templates/interview-framework.md)
+- [Competition solutions](competitions/README.md)
+- [Cheatsheets](cheatsheets/README.md)
+- [Learning materials](learning/README.md)
+- [Notebook guidance](notebooks/README.md)
+- [Curated resources](resources/README.md)
+
+## 🧭 Contributing
+
+Add focused, reproducible material to the most relevant section. Do not commit
+Kaggle credentials, private datasets, or generated artifacts; see
+[`.gitignore`](.gitignore) for files excluded from version control.

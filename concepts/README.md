@@ -187,6 +187,50 @@ No matter what type of ML problem you are solving, these universal assumptions m
 | Text / NLP | DeBERTa-v3, RoBERTa         | TF-IDF + Ridge/GBDT, FastText                 |
 | Vision     | ConvNeXt, EfficientNet-v2   | Swin Transformer, EVA-02                      |
 
+## 5. Major machine learning problem types
+
+### 5.1 Supervised Learning (Data with Labels)
+
+During training, the model uses labeled examples to learn the relationship
+between input features and target values.
+
+- **Regression:** Predicting a continuous numerical value.
+- **Classification:** Predicting one or more categories.
+  - **Binary classification:** Choosing between two classes.
+  - **Multiclass classification:** Choosing one class from three or more.
+  - **Multilabel classification:** Assigning multiple labels to one example.
+
+### 5.2 Unsupervised Learning (Data without Labels)
+
+The data has no target labels; the method looks for structure or patterns in
+the input data.
+
+- **Clustering:** Grouping similar observations.
+- **Dimensionality reduction:** Representing data with fewer features while
+  retaining useful information.
+- **Association rule learning:** Finding co-occurrence patterns or
+  if-then relationships among items.
+
+### 5.3 Specialized Data Problems
+
+- **Time-series forecasting:** Predicting future values from ordered
+  observations; preserve time order during validation.
+- **Anomaly detection:** Identifying observations that differ substantially
+  from expected patterns.
+- **Recommendation systems:** Suggesting items based on user, item, or
+  interaction data.
+
+### 5.4 Advanced & Domain-Specific Fields
+
+- **Natural language processing (NLP):** Working with text and speech.
+  - **Sentiment analysis:** Classifying text by expressed sentiment.
+  - **Translation:** Converting text from one language to another.
+- **Computer vision:** Extracting information from images or video.
+  - **Object detection:** Locating and classifying objects in an image.
+  - **Image segmentation:** Assigning a class to each pixel or region.
+- **Reinforcement learning:** Learning actions through interaction with an
+  environment and feedback in the form of rewards.
+
 ## To Be Discussed
 
 - Data leakage
